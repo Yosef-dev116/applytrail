@@ -1,3 +1,4 @@
+/* global chrome */
 // Store screenshots (1280x800) and the small promo tile (440x280).
 // Renders the real popup from dist/ with sample data, then places it in a wide frame.
 import { chromium } from '@playwright/test';
